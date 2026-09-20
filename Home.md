@@ -4,7 +4,7 @@ InfogennieAI is an AI-inspired, business-intelligence style data-analytics platf
 file and turn it into interactive charts in the browser. Built from scratch by Lavesh Paryani during
 a startup internship.
 
-Live demo: https://infogennie-ai.vercel.app/
+Live demo: https://infogennie-ai-seven.vercel.app/
 
 > Proprietary project - published for portfolio and evaluation only. See the
 > [LICENSE](https://github.com/laveshparyani/InfogennieAI/blob/main/LICENSE).
